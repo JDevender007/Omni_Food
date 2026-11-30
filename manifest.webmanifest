@@ -1,0 +1,24 @@
+{
+  "name": "Omnifood - Never cook again!",
+  "short_name": "Omnifood",
+  "description": "An AI-powered food subscription that will make you eat healthy again, 365 days per year.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#fdf2e9",
+  "theme_color": "#e67e22",
+  "icons": [
+    {
+      "src": "img/favicon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "img/favicon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ]
+}
