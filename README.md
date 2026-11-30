@@ -12,6 +12,7 @@ A fully responsive landing page for a fictional AI-powered meal-subscription ser
 ![Responsive](https://img.shields.io/badge/Responsive-320px%20to%201344px-e67e22?style=for-the-badge)
 ![axe-core](https://img.shields.io/badge/axe--core-0%20violations-3fb950?style=for-the-badge)
 ![PWA](https://img.shields.io/badge/PWA-ready-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
 **🌐 Live demo: [omnifood-devender.netlify.app](https://omnifood-devender.netlify.app/)** · **Repo:** [JDevender007/Omni_Food](https://github.com/JDevender007/Omni_Food)
 
@@ -204,21 +205,18 @@ Fixes applied on top of the course version:
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
-<img src="./assets/b_credits.svg" width="100%" alt="Credits"/>
-</div>
-
-- Design and original project: **Jonas Schmedtmann**, _Build Responsive Real-World Websites with HTML & CSS_
-- Icons: [Ionicons](https://ionicons.com/) · Font: [Rubik](https://fonts.google.com/specimen/Rubik)
-- Photography: course assets / Unsplash
-
-<div align="center">
 <img src="./assets/b_author.svg" width="100%" alt="Author"/>
 </div>
 
-**Devender J** · [GitHub](https://github.com/JDevender007) · [LinkedIn](https://www.linkedin.com/in/devender-j)
+**Devender J**<br/>
+Final-year Computer Science Engineering student · Python Developer · AI and Cybersecurity enthusiast
+
+[GitHub](https://github.com/JDevender007) · [LinkedIn](https://www.linkedin.com/in/devender-j)
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 <img src="./assets/b_license.svg" width="100%" alt="License"/>
 </div>
 
-MIT. Add a `LICENSE` file to make this explicit.
+Released under the [MIT License](LICENSE).
