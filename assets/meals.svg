@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img" aria-label="Sample meals on the page: Japanese Gyozas and Avocado Salad">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="6s" begin="0s" repeatCount="indefinite"/>
+<rect x="10" y="14" width="420" height="214" rx="18" fill="#fff4e6" stroke="#e67e22" stroke-opacity="0.7"/>
+<g transform="translate(100,100)"><path d="M-52 10 Q-52 -34 0 -38 Q52 -34 52 10 Q40 34 0 34 Q-40 34 -52 10 Z" fill="#f3d9a4" stroke="#e67e22" stroke-width="3"/><path d="M-34 -20 q6 -8 12 0 M-14 -26 q6 -8 12 0 M6 -26 q6 -8 12 0 M26 -20 q6 -8 12 0" fill="none" stroke="#e67e22" stroke-width="3" stroke-linecap="round"/></g>
+<text x="200" y="64" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;font-weight:800;fill:#b45309">Japanese Gyozas</text>
+<text x="200" y="90" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;fill:#7c4a12">Vegetarian</text>
+<text x="200" y="128" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;fill:#b45309">&#128293; 650 calories</text>
+<text x="200" y="154" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;fill:#b45309">NutriScore <tspan font-weight="800" fill="#3fa34d">74</tspan></text>
+<text x="200" y="180" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;fill:#b45309"><tspan fill="#f5a623">&#9733;</tspan> 4.9 <tspan fill="#7c4a12">(537 reviews)</tspan></text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="6s" begin="1.5s" repeatCount="indefinite"/>
+<rect x="470" y="14" width="420" height="214" rx="18" fill="#fff4e6" stroke="#e67e22" stroke-opacity="0.7"/>
+<g transform="translate(560,100)"><path d="M0 -50 Q36 -34 40 10 Q40 46 0 50 Q-40 46 -40 10 Q-36 -34 0 -50 Z" fill="#4c8b3a" stroke="#2f5d25" stroke-width="3"/><path d="M0 -42 Q28 -28 31 10 Q31 38 0 42 Q-31 38 -31 10 Q-28 -28 0 -42 Z" fill="#cfe58a"/><circle cx="0" cy="14" r="16" fill="#8b5a2b"/></g>
+<text x="660" y="64" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;font-weight:800;fill:#b45309">Avocado Salad</text>
+<text x="660" y="90" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;fill:#7c4a12">Vegan and Paleo</text>
+<text x="660" y="128" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;fill:#b45309">&#128293; 400 calories</text>
+<text x="660" y="154" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;fill:#b45309">NutriScore <tspan font-weight="800" fill="#3fa34d">92</tspan></text>
+<text x="660" y="180" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;fill:#b45309"><tspan fill="#f5a623">&#9733;</tspan> 4.8 <tspan fill="#7c4a12">(441 reviews)</tspan></text></g></svg>

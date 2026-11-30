@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" role="img" aria-label="About">
+<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#e67e22" stop-opacity="0.30"/><stop offset="1" stop-color="#e67e22" stop-opacity="0"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#e67e22" stop-opacity="0"/><stop offset="0.5" stop-color="#e67e22"/><stop offset="1" stop-color="#e67e22" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="900" height="60" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="900" height="60" fill="#fff4e6"/><rect width="900" height="60" fill="url(#a)"/><rect width="6" height="60" fill="#e67e22"/>
+<g transform="translate(40,38)"><path d="M-15 0 H15 Q13 11 0 12 Q-13 11 -15 0 Z" fill="#e67e22"/><rect x="-18" y="-3" width="36" height="4" rx="2" fill="#b45309"/>
+<path d="M0 -6 q-4 -5 0 -10 q4 -5 0 -10" fill="none" stroke="#e67e22" stroke-width="2" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;0.8;0" dur="4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 4;0 -4" dur="4s" repeatCount="indefinite"/></path></g>
+<text x="76" y="39" font-family="Rubik,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="800" fill="#b45309">About</text>
+<rect x="0" y="56" width="240" height="4" fill="url(#s)"><animate attributeName="x" values="-240;900" dur="7s" repeatCount="indefinite"/></rect></g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="126" viewBox="0 0 900 126" role="img" aria-label="5 breakpoints, 0 axe-core violations, 17 lazy-loaded images, 0 dependencies"><g><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.7s" begin="0.0s" fill="freeze"/>
+<rect x="12" y="10" width="204" height="106" rx="16" fill="#fff4e6" stroke="#e67e22" stroke-opacity="0.7"/>
+<text x="114" y="68" text-anchor="middle" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:42px;font-weight:800;fill:#b45309">5</text>
+<text x="114" y="96" text-anchor="middle" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;fill:#7c4a12">Responsive breakpoints</text></g><g><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.7s" begin="0.2s" fill="freeze"/>
+<rect x="234" y="10" width="204" height="106" rx="16" fill="#fff4e6" stroke="#e67e22" stroke-opacity="0.7"/>
+<text x="336" y="68" text-anchor="middle" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:42px;font-weight:800;fill:#b45309">0</text>
+<text x="336" y="96" text-anchor="middle" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;fill:#7c4a12">axe-core violations</text></g><g><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.7s" begin="0.4s" fill="freeze"/>
+<rect x="456" y="10" width="204" height="106" rx="16" fill="#fff4e6" stroke="#e67e22" stroke-opacity="0.7"/>
+<text x="558" y="68" text-anchor="middle" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:42px;font-weight:800;fill:#b45309">17</text>
+<text x="558" y="96" text-anchor="middle" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;fill:#7c4a12">Lazy-loaded images</text></g><g><animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="0.7s" begin="0.6000000000000001s" fill="freeze"/>
+<rect x="678" y="10" width="204" height="106" rx="16" fill="#fff4e6" stroke="#e67e22" stroke-opacity="0.7"/>
+<text x="780" y="68" text-anchor="middle" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:42px;font-weight:800;fill:#b45309">0</text>
+<text x="780" y="96" text-anchor="middle" style="font-family:Rubik,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;fill:#7c4a12">Dependencies to install</text></g></svg>
